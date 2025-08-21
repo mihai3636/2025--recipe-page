@@ -1,0 +1,9 @@
+@use "utils" as *;
+
+body {
+  font-family: var(--ff-main), sans-serif;
+  font-size: var(--fs-default);
+  font-weight: var(--fw-normal);
+
+  background-color: var(--clr-grey-2);
+}
