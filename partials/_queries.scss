@@ -1,0 +1,50 @@
+@use "./utils" as *;
+
+@media (max-width: toRem(740px)) {
+  .container {
+    padding: var(--sp-5);
+  }
+
+  .recipe-page {
+    padding: var(--sp-6);
+  }
+}
+
+@media (max-width: toRem(504px)) {
+  .header-title {
+    font-size: var(--fs-8);
+  }
+
+  .header-secondary {
+    font-size: var(--fs-5);
+  }
+
+  .header-primary {
+    font-size: var(--fs-7);
+  }
+}
+
+@media (max-width: toRem(376px)) {
+  .container {
+    padding: 0;
+  }
+
+  .recipe-page {
+    padding: 0;
+  }
+
+  .header-img {
+    border-radius: 0;
+  }
+
+  .header-body {
+    padding-inline: vaR(--sp-6);
+  }
+
+  .section-preparation {
+    margin-inline: var(--sp-6);
+  }
+  .section {
+    padding-inline: var(--sp-6);
+  }
+}

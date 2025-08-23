@@ -202,6 +202,10 @@ body {
   gap: var(--sp-2);
 }
 
+.ingredient {
+  display: flex;
+}
+
 .instructions-list {
   display: flex;
   flex-direction: column;
@@ -237,6 +241,46 @@ td {
 
 tr:not(:last-child) {
   border-bottom: 1px solid var(--clr-grey-1);
+}
+
+@media (max-width: 46.25rem) {
+  .container {
+    padding: var(--sp-5);
+  }
+  .recipe-page {
+    padding: var(--sp-6);
+  }
+}
+@media (max-width: 31.5rem) {
+  .header-title {
+    font-size: var(--fs-8);
+  }
+  .header-secondary {
+    font-size: var(--fs-5);
+  }
+  .header-primary {
+    font-size: var(--fs-7);
+  }
+}
+@media (max-width: 23.5rem) {
+  .container {
+    padding: 0;
+  }
+  .recipe-page {
+    padding: 0;
+  }
+  .header-img {
+    border-radius: 0;
+  }
+  .header-body {
+    padding-inline: vaR(--sp-6);
+  }
+  .section-preparation {
+    margin-inline: var(--sp-6);
+  }
+  .section {
+    padding-inline: var(--sp-6);
+  }
 }
 
 /*# sourceMappingURL=styles.css.map */

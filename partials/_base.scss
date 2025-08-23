@@ -133,6 +133,10 @@ body {
   gap: var(--sp-2);
 }
 
+.ingredient {
+  display: flex;
+}
+
 .instructions-list {
   display: flex;
   flex-direction: column;
